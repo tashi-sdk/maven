@@ -1,0 +1,53 @@
+Tashi SDK License
+
+Copyright (c) 2026 Daniil Voidilov. All rights reserved.
+
+"Tashi", "we" and "us" mean the copyright holder named above. "SDK" means the
+Tashi SDK for iOS and Android in binary form, with its documentation and sample
+code. "Service" means the Tashi music transfer service. By using the SDK you
+accept this license, for yourself or for the company you act for.
+
+1. License. We grant you a non-exclusive, worldwide, royalty-free,
+   non-transferable, revocable license to use the SDK, and to distribute it as
+   part of your applications, only to integrate those applications with the
+   Service. You may let your contractors use the SDK for you on the same terms.
+   You may copy and modify the sample code for the same purpose.
+
+2. Sandbox and live use. You may use the SDK with the Tashi sandbox free of
+   charge. Live use of the Service needs a separate agreement with us. If that
+   agreement and this license conflict, the agreement applies.
+
+3. Restrictions. Except where the law allows it despite this restriction, you
+   may not:
+   a) sell, rent, sublicense or distribute the SDK on its own;
+   b) reverse engineer, decompile or modify the SDK, except the sample code;
+   c) remove or hide copyright notices or the "Powered by Tashi" attribution
+      shown by the SDK, unless we agree in writing;
+   d) bypass keys, limits or security measures of the SDK or the Service.
+
+4. Your application. You are responsible for your application, for telling your
+   users how their data is used, and for following the laws and the third-party
+   terms that apply to it.
+
+5. Ownership. The SDK is licensed, not sold. We keep all rights not granted
+   here. This license gives no rights to our name or logo except the
+   attribution shown by the SDK.
+
+6. Third-party software. The SDK includes third-party components under their own
+   licenses, listed in the notices shipped with it. Those licenses govern those
+   components.
+
+7. Termination. This license ends automatically if you break it. We may also end
+   it by written notice, for example if we stop offering the Service. When it
+   ends, stop using the SDK and stop distributing it in new versions of your
+   applications. Sections 3 and 5 to 9 stay in effect.
+
+8. No warranty. THE SDK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+9. Liability. TO THE EXTENT THE LAW ALLOWS, WE ARE NOT LIABLE FOR ANY CLAIM,
+   DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM THE SDK OR ITS USE.
+
+Questions: team@transfermusic.art

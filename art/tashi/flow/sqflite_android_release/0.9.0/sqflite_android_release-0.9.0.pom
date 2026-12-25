@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  
+  
+  
+  
+  
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>art.tashi.flow</groupId>
+  <artifactId>sqflite_android_release</artifactId>
+  <version>0.9.0</version>
+  <packaging>aar</packaging>
+  <dependencies>
+    <dependency>
+      <groupId>io.flutter</groupId>
+      <artifactId>flutter_embedding_release</artifactId>
+      <version>1.0.0-587c18f873b8ab57330422bce09047420d9c7f42</version>
+      <scope>compile</scope>
+    </dependency>
+  </dependencies>
+</project>
